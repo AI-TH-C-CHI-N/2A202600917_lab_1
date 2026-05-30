@@ -1,0 +1,6 @@
+File Name                                             Modified             Size
+solution/                                      2026-04-02 15:34:06            0
+solution/__pycache__/                          2026-04-02 15:34:06            0
+solution/__pycache__/solution.cpython-311.pyc  2026-04-02 15:34:06        11258
+solution/exercises.md                          2026-04-02 16:35:56         6160
+solution/solution.py                           2026-04-02 15:20:08        10572
